@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body
+    style="height: 100vh; width: 100%; display: flex; align-items: center; justify-content: center;background-color: #b3b3b3;">
+
+    <div style="display: flex; justify-content: center;">
+        <div style="background-color: whitesmoke;  padding: 20px; border-radius: 8px;width: 90%;">
+
+            <h2 style="text-align: center;">Sign In</h2>
+            <h4 style="text-align: center;font-size: 12px;color: rgb(131, 131, 131);">Enter your credentials to access
+                your account</h4>
+
+            <input type="text" id="emaill" placeholder="Email Address"
+                style="width: 90%; padding: 10px; margin: 10px auto 0 auto; display: block; border-radius: 5px; border: 1px solid #ccc;">
+
+
+            <div style="position: relative; width: 100%; margin: 10px 0 0 0;">
+                <input type="password" placeholder="Password"
+                    style="width: 100%; padding: 10px 40px 10px 10px; border-radius: 5px; border: 1px solid #ccc; display: block; box-sizing: border-box;"
+                    id="pass">
+                <!-- Eye icon -->
+                <img src="https://cdn-icons-png.flaticon.com/512/159/159604.png" alt="eye" id="icon"
+                    style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; cursor: pointer;">
+            </div>
+
+
+            <br>
+
+            <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+
+                <div style="display: flex; align-items: center; gap: 8px;">
+                    <input type="checkbox" id="remember">
+                    <label for="remember" style="cursor: pointer;color: rgb(192, 183, 183);font-size: 12px;">Remember
+                        me</label>
+                </div>
+
+                <div>
+                    <p style="margin: 0; cursor: pointer; color: rgb(71, 71, 185);font-size: 13px;">Forgot password?</p>
+                </div>
+
+            </div>
+
+            <br>
+            <button
+                style="display: block; margin: 0 auto; padding: 10px 20px; background-color: blue; width: 99%; border: none; outline: none; color: white; border-radius: 5px;"
+                id="btn">
+                Sign In
+            </button>
+            <!-- <script>
+    const btn = document.getElementById('btn');
+    btn.addEventListener('click', () => {
+        alert('Button Pressed!');
+    });
+</script> -->
+
+
+            <div style="text-align: center; margin-top: 20px; font-family: Arial, sans-serif;">
+                <span style="color: rgb(158, 158, 158);font-size: 12px;">Don't have an account? </span>
+                <span style="color: rgb(113, 200, 230);font-size: 12px;">Create one</span>
+            </div>
+
+
+
+
+
+
+        </div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
